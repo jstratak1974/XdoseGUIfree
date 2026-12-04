@@ -223,6 +223,4 @@ affiliated with or endorsed by the authors or owners of the NRPB-SR262 data or o
 - *Xdose* - NRPB software distributing the corresponding data files (`VIEWn.ESD`, `VIEWn.DAP`).
 
 ## Licence
-
-Code licence: *choose one (for example MIT) and add a `LICENSE` file.*
 The licence of this repository covers the code only; it does **not** cover the NRPB / Xdose data.
